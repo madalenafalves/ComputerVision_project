@@ -1,0 +1,6 @@
+cd /Users/madalenaalves/Desktop/mestrado/CM/of_v0.12.1_ios_release/apps/myApps/InteractiveGallery
+make
+
+ou
+
+make RunRelease

@@ -1,0 +1,10 @@
+<gallery>
+    <media>
+        <file>image1.jpg</file>
+        <x>100</x>
+        <y>200</y>
+        <meanLuminance>123</meanLuminance>
+        <variance>45</variance>
+        <edgeDensity>0.32</edgeDensity>
+    </media>
+</gallery>
