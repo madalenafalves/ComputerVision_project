@@ -1,0 +1,9 @@
+bin/*
+!bin/data
+
+obj/
+build/
+*.o
+*.app
+.DS_Store
+.vscode/ipch
