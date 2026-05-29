@@ -9,13 +9,13 @@ void ofApp::setup() {
     // IMAGES
 
     GalleryImage img1;
-    img1.load("image1.jpg", 100, 100);
+    img1.load("360_F_10299968_1z4xdoUIBgeQ4GVKqsf1sg9sot3Qe6RV.jpg", 100, 100);
 
     GalleryImage img2;
-    img2.load("image2.jpg", 400, 200);
+    img2.load("360_F_485540961_amLaOGOx8vdPhaI1LL1GtViA3wSw3PvL.jpg", 400, 200);
 
     GalleryImage img3;
-    img3.load("image3.jpg", 700, 150);
+    img3.load("canva-beautiful-hillscape-with-vibrant-rainbow-and-colorful-wildflower-MAG01EQs38o.jpg", 700, 150);
 
     gallery.push_back(img1);
     gallery.push_back(img2);
@@ -184,7 +184,7 @@ void ofApp::update() {
 
         gallery[i].scale = depth;
 
-        if (gallery[i].edgeDensity > 50) {
+        if (gallery[i].edgeDensity > 10000) {
             gallery[i].width = 220;
             gallery[i].height = 220;
         } else {
@@ -348,6 +348,7 @@ void ofApp::mousePressed(int x, int y, int button) {
         if (gallery[i].mousePressed(x, y)) {
 
             selectedImage = i;
+            activeIndex = i;
 
             fullscreenMode = true;
 
@@ -418,7 +419,7 @@ void ofApp::saveXML() {
 
         xml.addValue(
             "file",
-            "image" + ofToString(i + 1) + ".jpg"
+            gallery[i].filePath
         );
 
         xml.addValue("x", gallery[i].x);

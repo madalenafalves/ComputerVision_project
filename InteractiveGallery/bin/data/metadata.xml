@@ -1,10 +1,26 @@
 <gallery>
     <media>
-        <file>image1.jpg</file>
+        <file>360_F_10299968_1z4xdoUIBgeQ4GVKqsf1sg9sot3Qe6RV.jpg</file>
         <x>100</x>
+        <y>100</y>
+        <meanLuminance>225.53</meanLuminance>
+        <variance>2460.21</variance>
+        <edgeDensity>18097</edgeDensity>
+    </media>
+    <media>
+        <file>360_F_485540961_amLaOGOx8vdPhaI1LL1GtViA3wSw3PvL.jpg</file>
+        <x>400</x>
         <y>200</y>
-        <meanLuminance>123</meanLuminance>
-        <variance>45</variance>
-        <edgeDensity>0.32</edgeDensity>
+        <meanLuminance>243.81</meanLuminance>
+        <variance>801.25</variance>
+        <edgeDensity>5594</edgeDensity>
+    </media>
+    <media>
+        <file>canva-beautiful-hillscape-with-vibrant-rainbow-and-colorful-wildflower-MAG01EQs38o.jpg</file>
+        <x>700</x>
+        <y>150</y>
+        <meanLuminance>112.22</meanLuminance>
+        <variance>2758.27</variance>
+        <edgeDensity>52469</edgeDensity>
     </media>
 </gallery>

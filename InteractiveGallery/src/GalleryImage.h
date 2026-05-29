@@ -6,6 +6,7 @@ class GalleryImage {
 public:
 
     ofImage image;
+    string filePath;
 
     float x;
     float y;

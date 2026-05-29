@@ -3,13 +3,19 @@
 
 void GalleryImage::load(string path, float posX, float posY) {
 
+    filePath = path;
+
     image.load(path);
 
     x = posX;
     y = posY;
+    targetX = posX;
+    targetY = posY;
 
     width = 200;
     height = 150;
+    brightness = 255;
+    alpha = 255;
 
     isDragging = false;
 
@@ -72,20 +78,31 @@ void GalleryImage::analyzeImage() {
     int w = image.getWidth();
     int h = image.getHeight();
 
+    if (w <= 0 || h <= 0) {
+        luminance = 0;
+        variance = 0;
+        edgeDensity = 0;
+        return;
+    }
+
     // -------------------------
     // LUMINANCE
     // -------------------------
     float sum = 0;
+    float sumSq = 0;
 
     for (int y = 0; y < h; y++) {
         for (int x = 0; x < w; x++) {
 
             ofColor c = image.getColor(x, y);
-            sum += (c.r + c.g + c.b) / 3.0f;
+            float value = (c.r + c.g + c.b) / 3.0f;
+            sum += value;
+            sumSq += value * value;
         }
     }
 
     luminance = sum / (w * h);
+    variance = (sumSq / (w * h)) - (luminance * luminance);
 
     // -------------------------
     // EDGE DETECTION (OpenCV)
